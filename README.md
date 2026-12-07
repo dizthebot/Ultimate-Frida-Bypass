@@ -311,3 +311,6 @@ The author assumes no responsibility for misuse of this script. Users are solely
 
 *Made with ❤️ for the security research community*  
 *Remember: With great power comes great responsibility!*
+
+
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/unfirdabya)
